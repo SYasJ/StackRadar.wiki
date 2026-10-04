@@ -7,6 +7,10 @@
 
 **Features**
 - [Network Guard](Network-Guard)
+- [Ports](Ports)
+- [Tools & packages](Tools-and-Packages)
+- [Caches & disk space](Caches-and-Disk-Space)
+- [Themes](Themes)
 - [Lineage graph](Lineage-Graph)
 - [AI agents & skills](AI-Agents-and-Skills)
 - [Schedules](Schedules)
