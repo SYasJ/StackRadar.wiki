@@ -1,1 +1,1 @@
-StackRadar · free, open, 100% local · [Download](https://github.com/SYasJ/StackRadar/releases) · [Source](https://github.com/SYasJ/StackRadar) · [Report an issue](https://github.com/SYasJ/StackRadar/issues)
+StackRadar · 100% local · free for personal use ([license](https://github.com/SYasJ/StackRadar/blob/main/LICENSE)) · [Download](https://github.com/SYasJ/StackRadar/releases) · [Source](https://github.com/SYasJ/StackRadar) · [Report an issue](https://github.com/SYasJ/StackRadar/issues)
