@@ -1,1 +1,34 @@
-Welcome to the StackRadar wiki!
+# StackRadar wiki
+
+> StackRadar was called **DevRadar** until v2.1. The old name clashed with several other developer projects.
+
+**StackRadar** is a free, open, 100% local dashboard for your developer machine. It finds every repo and app in the folders
+you choose and shows, on one screen, what each one is, how to run it, which ports and secrets it has, which AI agents and
+skills touched it, what runs on a schedule, where your disk space went, and which packages are outdated.
+
+![StackRadar overview](https://raw.githubusercontent.com/SYasJ/StackRadar/main/media/screenshots/01-overview.jpg)
+
+## Start here
+
+| | |
+|---|---|
+| 🚀 [Installation](Installation) | Desktop app (dmg / exe / AppImage) or run from source |
+| ⏱ [Quick start](Quick-Start) | Your first scan in two minutes |
+| 🗺 [Feature tour](Features-Tour) | Every tab, what it shows, what you can do |
+| ❓ [FAQ](FAQ) · 🛠 [Troubleshooting](Troubleshooting) | Common questions and fixes |
+
+## Deep dives
+
+- [Network Guard](Network-Guard): see what every app sends and receives, from which file, and allow / deny it (Low / Medium / Strict)
+- [Lineage graph](Lineage-Graph): how projects, runtimes, dependencies, ports, secrets, agents, skills and schedules connect
+- [AI agents & skills](AI-Agents-and-Skills): Claude Code, Codex, Hermes, OpenClaw, Paperclip and more, plus skill usage and duplicates
+- [Schedules](Schedules): every cron job, timer and agent job, with next-run times
+- [System monitor](System-Monitor): CPU, load, memory, disk, network, processes
+- [Package updates](Package-Updates): global and per-project updates from the app
+- [Hints & settings](Hints-and-Settings): turn hints and whole features on or off
+- [Desktop app & auto-update](Desktop-App-and-Auto-Update)
+- [Security & privacy](Security-and-Privacy)
+- [Local API](Local-API): script StackRadar from the command line
+- [Releasing & versioning](Releasing-and-Versioning)
+
+🎬 [56-second video tour](https://github.com/SYasJ/StackRadar/blob/main/media/video/stackradar-promo.mp4)

@@ -1,0 +1,1 @@
+StackRadar · free, open, 100% local · [Download](https://github.com/SYasJ/StackRadar/releases) · [Source](https://github.com/SYasJ/StackRadar) · [Report an issue](https://github.com/SYasJ/StackRadar/issues)
