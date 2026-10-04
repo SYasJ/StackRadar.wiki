@@ -1,6 +1,7 @@
 **StackRadar**
 - [Home](Home)
 - [Installation](Installation)
+- [Installing unsigned builds](Installing-Unsigned-Builds)
 - [Quick start](Quick-Start)
 - [Feature tour](Features-Tour)
 
@@ -18,5 +19,6 @@
 - [Security & privacy](Security-and-Privacy)
 - [Local API](Local-API)
 - [Releasing & versioning](Releasing-and-Versioning)
+- [Roadmap](Roadmap)
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
